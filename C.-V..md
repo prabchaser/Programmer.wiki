@@ -1,53 +1,53 @@
-Prabhat Mishra
-Vill- Dubaula, Post- Barahpur,
-Dist- Basti
-Contact no.: +918173820789
-Email ID: mishraprabhat1432@gmail.com
+# Prabhat Mishra <br>
+## Vill- ### Dubaula, ## Post-###  Barahpur, <br>
+## Dist- ### Basti <br>
+## Contact no.: ### +918173820789 <br>
+## Email ID: ### mishraprabhat1432@gmail.com <br>
 
-Education Qualification
-•	B. Tech. in C.S. from BBDU College with 60%
-•	Intermediate from Savitri Vidya Vihar Inter College with 76.8%
-•	High School from Shri Sharaswati Vidyalya with 53%
+## Education Qualification <br>
+### •	B. Tech. in C.S. from BBDU College with 60% <br>
+### •	Intermediate from Savitri Vidya Vihar Inter College with 76.8% <br>
+### •	High School from Shri Sharaswati Vidyalya with 53% <br>
 
-   Technical Expertise
-   Programming: C, C++, Java, HTML
-   Platforms: Linux, Windows
-   Database: SQL, Oracle, Microsoft Access.
+   ## Technical Expertise <br>
+##    Programming: ### C, C++, Java, HTML <br>
+##    Platforms: ### Linux, Windows <br>
+##    Database: ### SQL, Oracle, Microsoft Access. <br>
 
-Projects
-Account Management
-Duration: 5 days
-Language used: C Programming Language
+## Projects <br>
+## Account Management <br>
+## Duration: ### 5 days <br>
+## Language used:###  C Programming Language <br>
 
-Search Files
-Duration: 7 days
-Language used: HTML
+## Search Files <br>
+## Duration: ### 7 days <br>
+## Language used: ### HTML <br>
 
-Student Internal Marks
-Duration: 23 days
-Language: Java
-Database: MySQL
-Server: Xampp
+## Student Internal Marks <br>
+## Duration: ### 23 days <br>
+## Language used: ### Java <br>
+## Database: ### MySQL <br>
+## Server:###  xampp <br>
 
-E-Voting
-Duration: 45 days
-Language: php and java
-Database: MySQL
-Server: xampp
+## E-Voting <br>
+## Duration:###  45 days <br>
+## Language used: ### php and java <br>
+## Database:###  MySQL <br>
+## Server: ### xampp <br>
 
-Achievements
-•	Won second prize in Essay Writing competition in 2010 at National Level Competition.
-•	Won prize in 8km marathon in 2015.
-•	Won best student award in class 8th.
+## Achievements <br>
+### •	Won second prize in Essay Writing competition in 2010 at National Level Competition. <br>
+### •	Won prize in 8km marathon in 2015. <br>
+### •	Won best student award in class 8th. <br>
 
-Extra-Curricular Activities
-•	Member of National Service Scheme.
-•	Co-Founder of Prabhat Programming World YouTube Chanel.
-•	Co-Founder of TechSector (www.techsector.in).
+## Extra-Curricular Activities <br>
+### •	Member of National Service Scheme. <br>
+### •	Co-Founder of Prabhat Programming World YouTube Chanel. <br>
+### •	Co-Founder of TechSector (www.techsector.in). <br>
 
-Personal Details
-Date of Birth: 05.07.1997
-Residence: Lucknow, India
-Occupation: Computer Programmer, Entrepreneur
-Languages Known: English, Hindi, Gujarati, Bhojpuri
-Hobbies: Programming, travelling, Reading.
+## Personal Details <br>
+## Date of Birth: ### 05.07.1997 <br>
+## Residence: ### Lucknow, India <br>
+## Occupation:###  Computer Programmer, Entrepreneur <br>
+## Languages Known: ### English, Hindi, Gujarati, Bhojpuri <br>
+## Hobbies: ### Programming, travelling, Reading. <br>
